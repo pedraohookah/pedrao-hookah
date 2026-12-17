@@ -8,281 +8,134 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Plus Jakarta Sans',Arial,sans-serif}
 body{background:#06060c;color:#fff;padding-bottom:96px;overflow-x:hidden;position:relative}
-.smoke{position:fixed;bottom:-20px;left:10%;width:60px;height:60px;background:radial-gradient(circle,rgba(192,132,252,.35),transparent 70%);border-radius:50%;animation:smokeUp 6s infinite;z-index:0;pointer-events:none}
-.smoke2{left:70%;animation-delay:2s}.smoke3{left:40%;animation-delay:4s}
-@keyframes smokeUp{0%{transform:translateY(0) scale(.6);opacity:0}20%{opacity:.8}100%{transform:translateY(-90vh) scale(2.2);opacity:0}}
 .topbar{position:sticky;top:0;z-index:50;background:rgba(8,8,14,.72);backdrop-filter:blur(22px) saturate(180%);border-bottom:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-between;align-items:center;padding:12px 16px}
-.logo{display:flex;align-items:center;gap:11px;position:relative;z-index:2}
-.logo img{width:50px;height:50px;object-fit:cover;border-radius:16px;border:1px solid rgba(255,255,255,.2);box-shadow:0 0 20px rgba(168,85,247,.5)}
-.logo b{font-size:17px;line-height:1.05;letter-spacing:-.3px;background:linear-gradient(90deg,#fff,#e879f9);-webkit-background-clip:text;-webkit-text-fill-color:transparent}.logo small{color:#f472b6;font-size:10px;letter-spacing:3px;font-weight:800}
+.logo{display:flex;align-items:center;gap:11px}.logo img{width:50px;height:50px;object-fit:cover;border-radius:16px;border:1px solid rgba(255,255,255,.2)}
+.logo b{font-size:17px;line-height:1.05;background:linear-gradient(90deg,#fff,#e879f9);-webkit-background-clip:text;-webkit-text-fill-color:transparent}.logo small{color:#f472b6;font-size:10px;letter-spacing:3px;font-weight:800}
 .aberto{background:rgba(22,163,74,.15);color:#4ade80;border:1px solid rgba(74,222,128,.45);padding:7px 12px;border-radius:99px;font-size:12px;font-weight:800}
-.promoTop{background:linear-gradient(90deg,#fde047,#fb923c,#f43f5e);color:#000;text-align:center;padding:10px;font-size:13px;font-weight:800;cursor:pointer;position:relative;z-index:2}
+.promoTop{background:linear-gradient(90deg,#fde047,#fb923c,#f43f5e);color:#000;text-align:center;padding:10px;font-size:13px;font-weight:800;cursor:pointer}
 .promoTop b{background:#000;color:#fde047;padding:2px 8px;border-radius:6px;margin-left:6px}
-.stories{display:flex;gap:14px;overflow-x:auto;padding:16px 16px 4px;scrollbar-width:none;position:relative;z-index:2}
-.story{min-width:68px;text-align:center;cursor:pointer;flex-shrink:0}
-.storyCircle{width:64px;height:64px;border-radius:50%;padding:3px;background:conic-gradient(#f472b6,#a855f7,#fde047,#f472b6);margin:0 auto 6px;animation:spinSlow 8s linear infinite}
-@keyframes spinSlow{to{transform:rotate(360deg)}}
-.storyCircle div{width:100%;height:100%;background:#12121a;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;border:2px solid #06060c}
-.story b{font-size:11px;font-weight:700}
-.hero{margin:12px 16px 16px;border-radius:28px;overflow:hidden;position:relative;min-height:260px;display:flex;align-items:flex-end;box-shadow:0 24px 60px rgba(168,85,247,.3);border:1px solid rgba(255,255,255,.12);animation:slideUp .6s ease;z-index:2}
-.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.1) 0%,rgba(0,0,0,.72) 60%,rgba(6,6,12,.97) 100%)}
-.heroInner{position:relative;z-index:2;padding:26px;width:100%}
-.hero span{background:rgba(255,255,255,.18);backdrop-filter:blur(12px);font-size:11px;font-weight:800;padding:7px 12px;border-radius:99px;border:1px solid rgba(255,255,255,.25)}
-.hero h1{font-size:35px;line-height:1.02;margin:13px 0 8px;letter-spacing:-1.2px;text-shadow:0 4px 20px rgba(0,0,0,.6),0 0 30px rgba(244,114,182,.4)}.hero h1 i{color:#fde047;font-style:normal}
-.hero p{color:#e9d5ff;font-size:14px;line-height:1.5}
-.heroBtns{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
-.heroBtns button{border:none;padding:14px 22px;border-radius:99px;font-weight:800;cursor:pointer;font-size:14px;transition:.2s;box-shadow:0 8px 20px rgba(0,0,0,.3)}
-.heroBtns button:active{transform:scale(.95) translateY(2px)}
-.b1{background:#fff;color:#000}.b2{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.4)!important;backdrop-filter:blur(12px)}
-.garantia{margin:0 16px;background:linear-gradient(90deg,rgba(34,197,94,.15),rgba(34,197,94,.05));border:1px solid rgba(74,222,128,.35);border-radius:16px;padding:12px;text-align:center;font-size:13px;font-weight:700;position:relative;z-index:2}
-.mapa{margin:12px 16px 0;background:linear-gradient(135deg,#0f172a,#1e1b4b);border:1px solid rgba(96,165,250,.35);border-radius:20px;padding:15px;display:flex;justify-content:space-between;align-items:center;position:relative;z-index:2}
-.mapa b{font-size:14px}.mapa p{font-size:12px;color:#93c5fd;margin-top:3px}
-.mapa button{background:#3b82f6;color:#fff;border:none;padding:10px 14px;border-radius:99px;font-weight:800;cursor:pointer}
-.fidelidade{margin:12px 16px 0;background:linear-gradient(135deg,rgba(30,27,75,.95),rgba(76,29,149,.95));border:1px solid rgba(192,132,252,.45);border-radius:20px;padding:15px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 12px 30px rgba(124,58,237,.25);position:relative;z-index:2}
-.fidelidade b{font-size:14px}.fidelidade p{font-size:12px;color:#ddd6fe;margin-top:3px}
-.fidelidade button{background:linear-gradient(90deg,#fde047,#fb923c);color:#000;border:none;padding:11px 15px;border-radius:99px;font-weight:800;cursor:pointer;white-space:nowrap;box-shadow:0 6px 18px rgba(251,191,36,.45)}
-.frete{margin:12px 16px 0;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);border-radius:16px;padding:14px;backdrop-filter:blur(10px);position:relative;z-index:2}
-.frete b{font-size:13px}.frete p{font-size:12px;color:#a1a1aa;margin:4px 0 8px}
-.barra{height:8px;background:#27272a;border-radius:99px;overflow:hidden}.barra i{display:block;height:100%;background:linear-gradient(90deg,#4ade80,#22c55e);border-radius:99px;transition:.5s}
-.cats{display:flex;gap:10px;overflow-x:auto;padding:16px;scrollbar-width:none;position:relative;z-index:2}
-.catCard{min-width:82px;text-align:center;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);border-radius:18px;padding:14px 8px;cursor:pointer;flex-shrink:0;transition:.2s}
-.catCard.active{background:#fff;color:#000;transform:scale(1.06) translateY(-2px);box-shadow:0 10px 25px rgba(255,255,255,.25)}
-.catCard div{font-size:27px}.catCard b{font-size:12px}
-.search{padding:0 16px;position:relative;z-index:2}
-.search input{width:100%;padding:15px 15px 15px 44px;border-radius:16px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.05);color:#fff;outline:none;font-size:14px}
-.search input:focus{border-color:#c084fc;box-shadow:0 0 0 4px rgba(192,132,252,.18)}
-.search span{position:absolute;left:30px;top:14px}
-.sec{padding:20px 16px 11px;display:flex;justify-content:space-between;align-items:center;position:relative;z-index:2}
-.sec h2{font-size:20px;letter-spacing:-.5px}.sec a{color:#f472b6;font-size:13px;font-weight:700}
-.grid{padding:0 16px;display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:14px;position:relative;z-index:2}
-.card{background:linear-gradient(180deg,#1c1c29,#12121c);border:1px solid rgba(255,255,255,.09);border-radius:24px;overflow:hidden;position:relative;transition:.3s;animation:slideUp .5s ease;box-shadow:0 8px 25px rgba(0,0,0,.3)}
-@keyframes slideUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
-.card:hover{border-color:rgba(244,114,182,.6);transform:translateY(-4px);box-shadow:0 16px 35px rgba(244,114,182,.3)}
-.card img{width:100%;height:162px;object-fit:cover;transition:.5s;animation:floatImg 4s ease-in-out infinite}
-@keyframes floatImg{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
-.card:hover img{transform:scale(1.1)}
-.badge{position:absolute;top:10px;left:10px;background:linear-gradient(90deg,#fde047,#facc15);color:#000;font-size:11px;font-weight:900;padding:5px 9px;border-radius:99px;box-shadow:0 4px 14px rgba(0,0,0,.45);z-index:2}
-.off{position:absolute;top:10px;right:10px;background:#ef4444;color:#fff;font-size:11px;font-weight:900;padding:5px 8px;border-radius:99px;z-index:2}
-.fav{position:absolute;top:38px;right:10px;background:rgba(0,0,0,.55);backdrop-filter:blur(8px);border:none;width:34px;height:34px;border-radius:50%;font-size:16px;cursor:pointer;z-index:2}
-.card .b{padding:13px}
-.card h3{font-size:14px;min-height:38px;line-height:1.35;font-weight:700}
-.stars{color:#fde047;font-size:11px;margin:6px 0}.stars span{color:#a1a1aa}
-.old{color:#71717a;text-decoration:line-through;font-size:12px}
-.preco{color:#4ade80;font-weight:800;font-size:21px;letter-spacing:-.5px;text-shadow:0 0 18px rgba(74,222,128,.3)}
-.pix{font-size:11px;color:#4ade80;margin-top:2px;font-weight:600}
-.estoque{font-size:11px;color:#fb7185;font-weight:700;margin-top:4px}
-.card button{width:100%;background:linear-gradient(90deg,#22c55e,#16a34a);color:#fff;border:none;padding:12px;border-radius:13px;font-weight:800;cursor:pointer;margin-top:9px;box-shadow:0 5px 16px rgba(34,197,94,.35),inset 0 1px 0 rgba(255,255,255,.3);position:relative;overflow:hidden}
-.card button:active{transform:translateY(2px)}
-.card button::after{content:'';position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.4),transparent);animation:shine 2.5s infinite}
-@keyframes shine{0%{left:-80%}60%,100%{left:120%}}
-.kitFimSemana{margin:16px;background:linear-gradient(135deg,#7c2d12,#ea580c,#facc15);border-radius:24px;padding:20px;color:#fff;position:relative;overflow:hidden;z-index:2}
-.kitFimSemana h3{font-size:19px;margin:8px 0 6px}.kitFimSemana p{font-size:13px;opacity:.9}
-.kitFimSemana button{background:#fff;color:#000;border:none;padding:12px 20px;border-radius:99px;font-weight:800;cursor:pointer;margin-top:12px}
-.kit{margin:16px;background:linear-gradient(135deg,#1e1b4b,#312e81);border:1px solid rgba(192,132,252,.4);border-radius:24px;padding:19px;position:relative;z-index:2}
-.kit h3{margin-bottom:10px}.kit label{display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:14px}
-.kit input{width:20px;height:20px;accent-color:#c084fc}
-.kit button{width:100%;background:#fff;color:#000;border:none;padding:14px;border-radius:13px;font-weight:800;margin-top:13px;cursor:pointer}
-.combo{background:linear-gradient(135deg,#fef08a,#fde047,#facc15);color:#000;margin:16px;border-radius:24px;padding:19px;display:flex;gap:14px;align-items:center;box-shadow:0 14px 35px rgba(250,204,21,.3);position:relative;z-index:2}
-.combo img{width:94px;height:94px;object-fit:cover;border-radius:16px}
-.combo button{background:#000;color:#fff;border:none;padding:12px 17px;border-radius:99px;font-weight:800;cursor:pointer;margin-top:8px}
-.sugestao{margin:16px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.09);border-radius:20px;padding:17px;position:relative;z-index:2}
-.sugestao h3{font-size:15px;margin-bottom:10px}.sugestao p{font-size:13px;color:#a1a1aa;line-height:1.6}
-.avaliacao{margin:0 16px 12px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);border-radius:20px;padding:16px;display:flex;gap:12px;position:relative;z-index:2}
-.avatar{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#f472b6,#a855f7);display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0}
-.avaliacao p{color:#a1a1aa;font-size:13px;margin-top:6px;line-height:1.5}
-.cartBar{position:fixed;bottom:78px;left:50%;transform:translateX(-50%);width:calc(100% - 32px);max-width:620px;background:#fff;color:#000;border-radius:18px;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;z-index:60;cursor:pointer;box-shadow:0 14px 40px rgba(0,0,0,.6);animation:pulsa 2s infinite}
-@keyframes pulsa{0%,100%{transform:translateX(-50%) scale(1)}50%{transform:translateX(-50%) scale(1.02)}}
-.cartBar button{background:#16a34a;color:#fff;border:none;padding:12px 19px;border-radius:12px;font-weight:800}
-.bottomNav{position:fixed;bottom:0;left:0;right:0;background:rgba(10,10,18,.9);backdrop-filter:blur(20px);border-top:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-around;padding:10px 0 14px;z-index:55}
-.bottomNav div{text-align:center;font-size:11px;color:#a1a1aa;cursor:pointer;flex:1;font-weight:600}.bottomNav div.active{color:#f472b6}.bottomNav div span{font-size:21px;display:block}
-.wpp{position:fixed;bottom:150px;right:16px;width:54px;height:54px;background:linear-gradient(135deg,#25D366,#128C7E);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;z-index:60;cursor:pointer;box-shadow:0 12px 28px rgba(37,211,102,.55);animation:shake 3s infinite}
-@keyframes shake{0%,90%,100%{transform:rotate(0)}92%{transform:rotate(-8deg)}94%{transform:rotate(8deg)}96%{transform:rotate(-4deg)}98%{transform:rotate(4deg)}}
-.footer{background:#0a0a12;margin-top:30px;padding:30px 20px;text-align:center;border-top:1px solid rgba(255,255,255,.06);position:relative;z-index:2}
-.footer p{color:#a1a1aa;font-size:13px;line-height:1.7}
-.drawer{position:fixed;inset:0;background:rgba(0,0,0,.7);backdrop-filter:blur(4px);z-index:100;display:none}.drawer.open{display:block}
-.drawerBox{position:absolute;right:0;top:0;bottom:0;width:100%;max-width:420px;background:#12121a;padding:20px;overflow:auto;border-left:1px solid rgba(255,255,255,.1)}
-.itemCart{display:flex;gap:10px;background:#1c1c26;padding:11px;border-radius:14px;margin-bottom:8px;align-items:center}
-.itemCart img{width:55px;height:55px;object-fit:cover;border-radius:11px}
-.qBtn{background:#333;color:#fff;border:none;width:28px;height:28px;border-radius:8px;cursor:pointer}
-.drawerBox input,.drawerBox select{width:100%;padding:13px;border-radius:12px;border:1px solid #333;background:#0f0f16;color:#fff;margin:6px 0 12px;outline:none}
-.cupomBox{display:flex;gap:8px}.cupomBox input{flex:1}.cupomBox button{background:#a78bfa;color:#fff;border:none;padding:12px 16px;border-radius:11px;font-weight:800;cursor:pointer}
-.track{margin:16px 0;background:#1c1c26;border-radius:14px;padding:14px}
-.track div{font-size:13px;padding:5px 0}
-.track .ok{color:#4ade80}.track .wait{color:#888}
-.adminPanel{position:fixed;inset:0;background:rgba(0,0,0,.93);z-index:200;display:none;overflow:auto}.adminPanel.open{display:block}
-.adminBox{max-width:600px;margin:20px auto;background:#17171f;border-radius:20px;padding:20px}
-.adminBox input,.adminBox select{width:100%;padding:12px;border-radius:11px;border:1px solid #333;background:#0f0f16;color:#fff;margin:6px 0 12px;outline:none}
-.adminBox button{padding:12px 16px;border:none;border-radius:11px;font-weight:800;cursor:pointer}
-.btnGreen{background:#25D366;color:#fff}.btnWhite{background:#fff;color:#000}.btnRed{background:#ef4444;color:#fff}
-.prodAdmin{display:flex;gap:10px;align-items:center;background:#0f0f16;padding:10px;border-radius:12px;margin-bottom:8px}
-.prodAdmin img{width:50px;height:50px;object-fit:cover;border-radius:8px}
-.dash{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}
-.dashCard{background:#0f0f16;border-radius:14px;padding:14px;text-align:center}.dashCard b{font-size:22px;display:block}.dashCard span{font-size:12px;color:#999}
-.toast{position:fixed;top:70px;left:50%;transform:translateX(-50%);background:#fff;color:#000;padding:13px 19px;border-radius:99px;font-weight:800;z-index:300;display:none;box-shadow:0 12px 30px rgba(0,0,0,.5)}
-.ageGate{position:fixed;inset:0;background:rgba(0,0,0,.96);z-index:400;display:flex;align-items:center;justify-content:center;padding:20px}
-.ageBox{background:#17171f;border-radius:24px;padding:28px;text-align:center;max-width:400px;width:100%;border:1px solid #333}
-.ageBox button{padding:14px;border:none;border-radius:12px;font-weight:800;cursor:pointer;width:100%;margin-top:10px}
+.stories{display:flex;gap:14px;overflow-x:auto;padding:16px 16px 4px}.story{min-width:68px;text-align:center;cursor:pointer;flex-shrink:0}.storyCircle{width:64px;height:64px;border-radius:50%;padding:3px;background:conic-gradient(#f472b6,#a855f7,#fde047,#f472b6);margin:0 auto 6px}.storyCircle div{width:100%;height:100%;background:#12121a;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;border:2px solid #06060c}.story b{font-size:11px}
+.hero{margin:12px 16px 16px;border-radius:28px;overflow:hidden;position:relative;min-height:260px;display:flex;align-items:flex-end;box-shadow:0 24px 60px rgba(168,85,247,.3);border:1px solid rgba(255,255,255,.12)}.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.1) 0%,rgba(0,0,0,.72) 60%,rgba(6,6,12,.97) 100%)}.heroInner{position:relative;z-index:2;padding:26px;width:100%}.hero span{background:rgba(255,255,255,.18);font-size:11px;font-weight:800;padding:7px 12px;border-radius:99px;border:1px solid rgba(255,255,255,.25)}.hero h1{font-size:35px;line-height:1.02;margin:13px 0 8px}.hero h1 i{color:#fde047;font-style:normal}.hero p{color:#e9d5ff;font-size:14px}.heroBtns{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}.heroBtns button{border:none;padding:14px 22px;border-radius:99px;font-weight:800;cursor:pointer;font-size:14px}.b1{background:#fff;color:#000}.b2{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.garantia{margin:0 16px;background:rgba(34,197,94,.15);border:1px solid rgba(74,222,128,.35);border-radius:16px;padding:12px;text-align:center;font-size:13px;font-weight:700}
+.mapa{margin:12px 16px 0;background:linear-gradient(135deg,#0f172a,#1e1b4b);border:1px solid rgba(96,165,250,.35);border-radius:20px;padding:15px;display:flex;justify-content:space-between;align-items:center}.mapa button{background:#3b82f6;color:#fff;border:none;padding:10px 14px;border-radius:99px;font-weight:800;cursor:pointer}
+.fidelidade{margin:12px 16px 0;background:linear-gradient(135deg,#1e1b4b,#312e81);border:1px solid rgba(192,132,252,.45);border-radius:20px;padding:15px;display:flex;justify-content:space-between;align-items:center}.fidelidade button{background:linear-gradient(90deg,#fde047,#fb923c);color:#000;border:none;padding:11px 15px;border-radius:99px;font-weight:800;cursor:pointer;white-space:nowrap}
+.frete{margin:12px 16px 0;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);border-radius:16px;padding:14px}.barra{height:8px;background:#27272a;border-radius:99px;overflow:hidden}.barra i{display:block;height:100%;background:linear-gradient(90deg,#4ade80,#22c55e);border-radius:99px}
+.cats{display:flex;gap:10px;overflow-x:auto;padding:16px}.catCard{min-width:82px;text-align:center;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);border-radius:18px;padding:14px 8px;cursor:pointer;flex-shrink:0}.catCard.active{background:#fff;color:#000}.catCard div{font-size:27px}.catCard b{font-size:12px}
+.search{padding:0 16px}.search input{width:100%;padding:15px 15px 15px 44px;border-radius:16px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.05);color:#fff;outline:none;font-size:14px}
+.sec{padding:20px 16px 11px;display:flex;justify-content:space-between;align-items:center}.sec h2{font-size:20px}.sec a{color:#f472b6;font-size:13px;font-weight:700}
+.grid{padding:0 16px;display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:14px}
+.card{background:linear-gradient(180deg,#1c1c29,#12121c);border:1px solid rgba(255,255,255,.09);border-radius:24px;overflow:hidden;position:relative}.card img{width:100%;height:162px;object-fit:cover}.badge{position:absolute;top:10px;left:10px;background:linear-gradient(90deg,#fde047,#facc15);color:#000;font-size:11px;font-weight:900;padding:5px 9px;border-radius:99px;z-index:2}.off{position:absolute;top:10px;right:10px;background:#ef4444;color:#fff;font-size:11px;font-weight:900;padding:5px 8px;border-radius:99px;z-index:2}.fav{position:absolute;top:38px;right:10px;background:rgba(0,0,0,.55);border:none;width:34px;height:34px;border-radius:50%;font-size:16px;cursor:pointer;z-index:2}.card .b{padding:13px}.card h3{font-size:14px;min-height:38px;line-height:1.35}.stars{color:#fde047;font-size:11px;margin:6px 0}.stars span{color:#a1a1aa}.old{color:#71717a;text-decoration:line-through;font-size:12px}.preco{color:#4ade80;font-weight:800;font-size:21px}.pix{font-size:11px;color:#4ade80;margin-top:2px;font-weight:600}.estoque{font-size:11px;color:#fb7185;font-weight:700;margin-top:4px}.card button{width:100%;background:linear-gradient(90deg,#22c55e,#16a34a);color:#fff;border:none;padding:12px;border-radius:13px;font-weight:800;cursor:pointer;margin-top:9px}
+.kitFimSemana{margin:16px;background:linear-gradient(135deg,#7c2d12,#ea580c,#facc15);border-radius:24px;padding:20px;color:#fff}.kitFimSemana button{background:#fff;color:#000;border:none;padding:12px 20px;border-radius:99px;font-weight:800;cursor:pointer;margin-top:12px}
+.sugestao{margin:16px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.09);border-radius:20px;padding:17px}.kit{margin:16px;background:linear-gradient(135deg,#1e1b4b,#312e81);border:1px solid rgba(192,132,252,.4);border-radius:24px;padding:19px}.kit label{display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:14px}.kit input{width:20px;height:20px;accent-color:#c084fc}.kit button{width:100%;background:#fff;color:#000;border:none;padding:14px;border-radius:13px;font-weight:800;margin-top:13px;cursor:pointer}
+.combo{background:linear-gradient(135deg,#fef08a,#fde047,#facc15);color:#000;margin:16px;border-radius:24px;padding:19px;display:flex;gap:14px;align-items:center}.combo img{width:94px;height:94px;object-fit:cover;border-radius:16px}.combo button{background:#000;color:#fff;border:none;padding:12px 17px;border-radius:99px;font-weight:800;cursor:pointer;margin-top:8px}
+.avaliacao{margin:0 16px 12px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);border-radius:20px;padding:16px;display:flex;gap:12px}.avatar{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#f472b6,#a855f7);display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0}.avaliacao p{color:#a1a1aa;font-size:13px;margin-top:6px;line-height:1.5}
+.cartBar{position:fixed;bottom:78px;left:50%;transform:translateX(-50%);width:calc(100% - 32px);max-width:620px;background:#fff;color:#000;border-radius:18px;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;z-index:60;cursor:pointer;box-shadow:0 14px 40px rgba(0,0,0,.6)}.cartBar button{background:#16a34a;color:#fff;border:none;padding:12px 19px;border-radius:12px;font-weight:800}
+.bottomNav{position:fixed;bottom:0;left:0;right:0;background:rgba(10,10,18,.9);backdrop-filter:blur(20px);border-top:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-around;padding:10px 0 14px;z-index:55}.bottomNav div{text-align:center;font-size:11px;color:#a1a1aa;cursor:pointer;flex:1;font-weight:600}.bottomNav div.active{color:#f472b6}.bottomNav div span{font-size:21px;display:block}
+.wpp{position:fixed;bottom:150px;right:16px;width:54px;height:54px;background:linear-gradient(135deg,#25D366,#128C7E);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;z-index:60;cursor:pointer}
+.footer{background:#0a0a12;margin-top:30px;padding:30px 20px;text-align:center;border-top:1px solid rgba(255,255,255,.06)}.footer p{color:#a1a1aa;font-size:13px;line-height:1.7}
+.drawer{position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:100;display:none}.drawer.open{display:block}.drawerBox{position:absolute;right:0;top:0;bottom:0;width:100%;max-width:420px;background:#12121a;padding:20px;overflow:auto}.itemCart{display:flex;gap:10px;background:#1c1c26;padding:11px;border-radius:14px;margin-bottom:8px;align-items:center}.itemCart img{width:55px;height:55px;object-fit:cover;border-radius:11px}.qBtn{background:#333;color:#fff;border:none;width:28px;height:28px;border-radius:8px;cursor:pointer}.drawerBox input,.drawerBox select{width:100%;padding:13px;border-radius:12px;border:1px solid #333;background:#0f0f16;color:#fff;margin:6px 0 12px;outline:none}.cupomBox{display:flex;gap:8px}.cupomBox input{flex:1}.cupomBox button{background:#a78bfa;color:#fff;border:none;padding:12px 16px;border-radius:11px;font-weight:800;cursor:pointer}.track{margin:16px 0;background:#1c1c26;border-radius:14px;padding:14px}.track .ok{color:#4ade80}.track .wait{color:#888}
+.adminPanel{position:fixed;inset:0;background:rgba(0,0,0,.93);z-index:9999;display:none;overflow:auto}.adminPanel.open{display:block}.adminBox{max-width:600px;margin:20px auto;background:#17171f;border-radius:20px;padding:20px}.adminBox input,.adminBox select{width:100%;padding:12px;border-radius:11px;border:1px solid #333;background:#0f0f16;color:#fff;margin:6px 0 12px;outline:none}.adminBox button{padding:12px 16px;border:none;border-radius:11px;font-weight:800;cursor:pointer}.btnGreen{background:#25D366;color:#fff}.btnWhite{background:#fff;color:#000}.btnRed{background:#ef4444;color:#fff}.prodAdmin{display:flex;gap:10px;align-items:center;background:#0f0f16;padding:10px;border-radius:12px;margin-bottom:8px}.prodAdmin img{width:50px;height:50px;object-fit:cover;border-radius:8px}.dash{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}.dashCard{background:#0f0f16;border-radius:14px;padding:14px;text-align:center}.dashCard b{font-size:22px;display:block}.dashCard span{font-size:12px;color:#999}
+.toast{position:fixed;top:70px;left:50%;transform:translateX(-50%);background:#fff;color:#000;padding:13px 19px;border-radius:99px;font-weight:800;z-index:10000;display:none}
+.ageGate{position:fixed;inset:0;background:rgba(0,0,0,.96);z-index:400;display:flex;align-items:center;justify-content:center;padding:20px}.ageBox{background:#17171f;border-radius:24px;padding:28px;text-align:center;max-width:400px;width:100%;border:1px solid #333}.ageBox button{padding:14px;border:none;border-radius:12px;font-weight:800;cursor:pointer;width:100%;margin-top:10px}
 .socialProof{position:fixed;bottom:155px;left:16px;background:#fff;color:#000;border-radius:14px;padding:11px 14px;display:flex;gap:10px;align-items:center;z-index:70;box-shadow:0 10px 30px rgba(0,0,0,.4);max-width:280px;display:none}
-.storyModal{position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:350;display:none;align-items:center;justify-content:center;padding:20px}
-.storyModal.open{display:flex}
-.storyCard{background:linear-gradient(180deg,#1e1b4b,#7c3aed);border-radius:24px;padding:28px;text-align:center;max-width:360px;width:100%}
-.storyCard button{padding:13px 20px;border:none;border-radius:99px;font-weight:800;cursor:pointer;margin-top:14px;width:100%}
+.storyModal{position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:350;display:none;align-items:center;justify-content:center;padding:20px}.storyModal.open{display:flex}.storyCard{background:linear-gradient(180deg,#1e1b4b,#7c3aed);border-radius:24px;padding:28px;text-align:center;max-width:360px;width:100%}.storyCard button{padding:13px 20px;border:none;border-radius:99px;font-weight:800;cursor:pointer;margin-top:14px;width:100%}
 </style>
 </head>
 <body>
-<div class="smoke"></div><div class="smoke smoke2"></div><div class="smoke smoke3"></div>
-
 <div class="ageGate" id="ageGate"><div class="ageBox"><img src="logo.png.jpg" style="width:90px;height:90px;object-fit:cover;border-radius:20px"><h2 style="margin:12px 0 6px">Você tem mais de 18 anos?</h2><p style="color:#999;font-size:14px">Este site vende produtos para maiores de 18 anos.</p><button style="background:#25D366;color:#fff" onclick="document.getElementById('ageGate').style.display='none'">✅ SIM, TENHO +18</button><button style="background:#333;color:#fff" onclick="alert('Site só para maiores de 18 anos.')">❌ NÃO TENHO</button></div></div>
-
 <div class="promoTop" onclick="usarCupom()">🎁 CUPOM PEDRAO10 = 10% OFF • Clique pra copiar <b id="timer">02:59:59</b></div>
 <div class="topbar"><div class="logo"><img src="logo.png.jpg"><div><b>PEDRÃO<br>HOOKAH SHOP</b><br><small>SUZANO • SP</small></div></div><div class="aberto">● ABERTO • 30 MIN</div></div>
-
-<div class="stories">
-  <div class="story" onclick="abrirStory('🔥 PROMO DA SEMANA','Love 66 + Carvão por R$ 54,90! Só hoje!')"><div class="storyCircle"><div>🔥</div></div><b>Promo</b></div>
-  <div class="story" onclick="abrirStory('✨ NOVIDADE','Chegou Pod 6000 Puffs! Corre que acaba rápido!')"><div class="storyCircle"><div>✨</div></div><b>Novidade</b></div>
-  <div class="story" onclick="abrirStory('🎒 COMBOS','Monte seu rolê e economize no frete!')"><div class="storyCircle"><div>🎒</div></div><b>Combos</b></div>
-  <div class="story" onclick="abrirStory('⭐ AVALIAÇÕES','4.9 estrelas • 312 clientes felizes em Suzano!')"><div class="storyCircle"><div>⭐</div></div><b>Avaliações</b></div>
-  <div class="story" onclick="abrirStory('🎁 CLUBE PEDRÃO','Junte pontos e ganhe R$ 10 OFF!')"><div class="storyCircle"><div>🎁</div></div><b>Clube</b></div>
-</div>
-
-<div class="hero">
-  <img class="bg" src="https://images.unsplash.com/photo-1527661591475-527312dd65f5?w=900">
-  <div class="heroInner">
-    <span>🏆 Nº1 EM SUZANO • 4.9 ⭐ • 312 AVALIAÇÕES</span>
-    <h1>Seu rolê completo<br>em <i>30 minutos.</i></h1>
-    <p>Essência, carvão, rosh e narguilé • Entrega rápida em Suzano</p>
-    <div class="heroBtns"><button class="b1" onclick="document.getElementById('grid').scrollIntoView({behavior:'smooth'})">VER PRODUTOS →</button><button class="b2" onclick="abrirZap()">💬 CHAMAR NO ZAP</button></div>
-  </div>
-</div>
-
+<div class="stories"><div class="story" onclick="abrirStory('🔥 PROMO DA SEMANA','Love 66 + Carvão por R$ 54,90! Só hoje!')"><div class="storyCircle"><div>🔥</div></div><b>Promo</b></div><div class="story" onclick="abrirStory('✨ NOVIDADE','Chegou Pod 6000 Puffs!')"><div class="storyCircle"><div>✨</div></div><b>Novidade</b></div><div class="story" onclick="abrirStory('🎒 COMBOS','Monte seu rolê e economize!')"><div class="storyCircle"><div>🎒</div></div><b>Combos</b></div><div class="story" onclick="abrirStory('⭐ AVALIAÇÕES','4.9 estrelas • 312 clientes!')"><div class="storyCircle"><div>⭐</div></div><b>Avaliações</b></div><div class="story" onclick="abrirStory('🎁 CLUBE PEDRÃO','Junte pontos e ganhe R$ 10 OFF!')"><div class="storyCircle"><div>🎁</div></div><b>Clube</b></div></div>
+<div class="hero"><img class="bg" src="https://images.unsplash.com/photo-1527661591475-527312dd65f5?w=900"><div class="heroInner"><span>🏆 Nº1 EM SUZANO • 4.9 ⭐ • 312 AVALIAÇÕES</span><h1>Seu rolê completo<br>em <i>30 minutos.</i></h1><p>Essência, carvão, rosh e narguilé • Entrega rápida em Suzano</p><div class="heroBtns"><button class="b1" onclick="document.getElementById('grid').scrollIntoView({behavior:'smooth'})">VER PRODUTOS →</button><button class="b2" onclick="abrirZap()">💬 CHAMAR NO ZAP</button></div></div></div>
 <div class="garantia">✅ ENTREGA EM 30 MIN OU O FRETE É POR NOSSA CONTA 🛵</div>
-
 <div class="mapa"><div><b>🛵 Entrega em 30 min</b><p>📍 Você está em Suzano • Entregador a 2 km</p></div><button onclick="abrirZap()">RASTREAR →</button></div>
-
 <div class="fidelidade"><div><b>🎁 Clube Pedrão - Fidelidade</b><p>Você tem <b id="pontosTxt" style="color:#fde047">0 pontos</b> • 100 pts = R$ 10 OFF</p><div class="barra" style="margin-top:8px"><i id="pontosBar" style="width:0%;background:linear-gradient(90deg,#fde047,#fb923c)"></i></div></div><button onclick="resgatarPontos()">RESGATAR</button></div>
-
 <div class="frete"><b id="freteTxt">🛵 Falta R$ 99,00 p/ frete grátis</b><p>Peça mais e ganhe entrega grátis em Suzano</p><div class="barra"><i id="freteBar" style="width:0%"></i></div></div>
-
-<div class="cats">
-  <div class="catCard active" onclick="filtrarCat('todos',this)"><div>🛍️</div><b>Todos</b></div>
-  <div class="catCard" onclick="filtrarCat('narguile',this)"><div>💨</div><b>Narguilé</b></div>
-  <div class="catCard" onclick="filtrarCat('essencia',this)"><div>💜</div><b>Essência</b></div>
-  <div class="catCard" onclick="filtrarCat('carvao',this)"><div>🔥</div><b>Carvão</b></div>
-  <div class="catCard" onclick="filtrarCat('rosh',this)"><div>🏺</div><b>Rosh</b></div>
-  <div class="catCard" onclick="filtrarCat('vape',this)"><div>🫁</div><b>Vape</b></div>
-</div>
-
-<div class="search"><span style="position:absolute;left:30px;top:14px">🔍</span><input id="search" placeholder="Buscar essência, narguilé, carvão..." oninput="filtrar()"></div>
+<div class="cats"><div class="catCard active" onclick="filtrarCat('todos',this)"><div>🛍️</div><b>Todos</b></div><div class="catCard" onclick="filtrarCat('narguile',this)"><div>💨</div><b>Narguilé</b></div><div class="catCard" onclick="filtrarCat('essencia',this)"><div>💜</div><b>Essência</b></div><div class="catCard" onclick="filtrarCat('carvao',this)"><div>🔥</div><b>Carvão</b></div><div class="catCard" onclick="filtrarCat('rosh',this)"><div>🏺</div><b>Rosh</b></div><div class="catCard" onclick="filtrarCat('vape',this)"><div>🫁</div><b>Vape</b></div></div>
+<div class="search"><input id="search" placeholder="🔍 Buscar essência, narguilé, carvão..." oninput="filtrar()"></div>
 <div class="sec"><h2>🔥 Mais Vendidos</h2><a>Ver tudo →</a></div>
 <div class="grid" id="grid"></div>
-
-<div class="kitFimSemana"><span style="background:rgba(255,255,255,.25);padding:5px 10px;border-radius:99px;font-size:11px;font-weight:800">🎉 KIT FIM DE SEMANA</span><h3>Kit Completo do Rolê</h3><p>Love 66 + Carvão + Rosh por só <b>R$ 99,90</b> • Economize R$ 9,80</p><button onclick="add(1);add(2);add(3)">QUERO O KIT →</button></div>
-
-<div class="sugestao"><h3>💡 Dica do Pedrão</h3><p>Quem comprou <b>Love 66</b> também levou <b>Carvão de Coco</b> e <b>Rosh Cerâmica</b>. O combo fica perfeito!<br><br><button onclick="add(1);add(2);add(3)" style="background:linear-gradient(90deg,#c084fc,#f472b6);color:#fff;border:none;padding:12px 19px;border-radius:99px;font-weight:800;cursor:pointer">ADICIONAR OS 3 JUNTOS →</button></p></div>
-
-<div class="kit"><h3>🎒 Monte Seu Rolê - Kit Pronto</h3><p style="font-size:13px;color:#ddd6fe;margin-bottom:8px">Marca o que você quer e monta seu kit com 1 clique:</p><label><input type="checkbox" class="kitCheck" data-idx="1"> Essência Love 66 - R$ 24,90</label><label><input type="checkbox" class="kitCheck" data-idx="2"> Carvão 1kg - R$ 34,90</label><label><input type="checkbox" class="kitCheck" data-idx="3"> Rosh Cerâmica - R$ 49,90</label><label><input type="checkbox" class="kitCheck" data-idx="0"> Narguilé Completo - R$ 349,90</label><button onclick="montarKit()">🛒 ADICIONAR KIT NO CARRINHO</button></div>
-
-<div class="combo"><img src="https://images.unsplash.com/photo-1569529465841-dfecdab7503b?w=400"><div><span style="background:#000;color:#fde047;font-size:11px;font-weight:900;padding:4px 8px;border-radius:99px">COMBO QUE MAIS VENDE</span><h3 style="margin:8px 0 4px">Love 66 + Carvão 1kg</h3><p style="font-size:13px;color:#555">De <s>R$ 59,80</s> por <b style="font-size:18px">R$ 54,90</b> • + 5% OFF no PIX</p><button onclick="add(1);add(2)">QUERO O COMBO →</button></div></div>
-
+<div class="kitFimSemana"><h3>Kit Completo do Rolê</h3><p>Love 66 + Carvão + Rosh por só <b>R$ 99,90</b></p><button onclick="add(1);add(2);add(3)">QUERO O KIT →</button></div>
+<div class="sugestao"><h3>💡 Dica do Pedrão</h3><p>Quem comprou <b>Love 66</b> também levou <b>Carvão de Coco</b> e <b>Rosh Cerâmica</b>.<br><br><button onclick="add(1);add(2);add(3)" style="background:linear-gradient(90deg,#c084fc,#f472b6);color:#fff;border:none;padding:12px 19px;border-radius:99px;font-weight:800;cursor:pointer">ADICIONAR OS 3 JUNTOS →</button></p></div>
+<div class="kit"><h3>🎒 Monte Seu Rolê</h3><label><input type="checkbox" class="kitCheck" data-idx="1"> Essência Love 66 - R$ 24,90</label><label><input type="checkbox" class="kitCheck" data-idx="2"> Carvão 1kg - R$ 34,90</label><label><input type="checkbox" class="kitCheck" data-idx="3"> Rosh Cerâmica - R$ 49,90</label><label><input type="checkbox" class="kitCheck" data-idx="0"> Narguilé Completo - R$ 349,90</label><button onclick="montarKit()">🛒 ADICIONAR KIT NO CARRINHO</button></div>
+<div class="combo"><img src="https://images.unsplash.com/photo-1569529465841-dfecdab7503b?w=400"><div><h3>Love 66 + Carvão 1kg</h3><p>De <s>R$ 59,80</s> por <b>R$ 54,90</b></p><button onclick="add(1);add(2)">QUERO O COMBO →</button></div></div>
 <div class="sec"><h2>⭐ O que falam do Pedrão</h2></div>
-<div class="avaliacao"><div class="avatar">👦</div><div><b>Matheus - Suzano</b> ⭐⭐⭐⭐⭐<p>"Pediu 19h, chegou 19h25. Essência original, atendimento top. Virei cliente fixo!"</p></div></div>
-<div class="avaliacao"><div class="avatar">👩</div><div><b>Ana - Suzano</b> ⭐⭐⭐⭐⭐<p>"Melhor preço da região, o combo Love 66 vale muito a pena. Usei o cupom PEDRAO10!"</p></div></div>
-<div class="avaliacao"><div class="avatar">🧑</div><div><b>Lucas - Suzano</b> ⭐⭐⭐⭐⭐<p>"Juntei pontos e ganhei R$ 10 de desconto. Pedrão é brabo!"</p></div></div>
-
-<div class="footer"><h3>💨 PEDRÃO HOOKAH SHOP</h3><p>📍 Suzano - SP<br>🕐 Seg a Dom • 14h às 00h • Entrega em 30 min<br>💳 Pix • Dinheiro • Cartão<br>📲 Atendimento via WhatsApp<br><br><button onclick="compartilhar()" style="background:#25D366;color:#fff;border:none;padding:11px 18px;border-radius:99px;font-weight:800;cursor:pointer;margin:8px 0">📤 COMPARTILHAR E GANHAR 10% OFF</button><br>© 2026 Pedrão Hookah Shop • 🔞 Proibido para menores de 18 anos</p></div>
-
+<div class="avaliacao"><div class="avatar">👦</div><div><b>Matheus - Suzano</b> ⭐⭐⭐⭐⭐<p>"Pediu 19h, chegou 19h25. Essência original, atendimento top!"</p></div></div>
+<div class="avaliacao"><div class="avatar">👩</div><div><b>Ana - Suzano</b> ⭐⭐⭐⭐⭐<p>"Melhor preço da região, o combo Love 66 vale muito a pena!"</p></div></div>
+<div class="footer"><h3>💨 PEDRÃO HOOKAH SHOP</h3><p>📍 Suzano - SP<br>🕐 Seg a Dom • 14h às 00h • Entrega em 30 min<br>💳 Pix • Dinheiro • Cartão<br>© 2026 Pedrão Hookah Shop • 🔞 Proibido para menores de 18 anos</p></div>
 <div class="wpp" onclick="abrirZap()">💬</div>
 <div class="toast" id="toast">✅ Adicionado!</div>
 <div class="socialProof" id="socialProof"><div style="font-size:28px">🛒</div><div><b id="spNome">Lucas de Suzano</b><p id="spTexto">acabou de comprar Love 66</p></div></div>
 <div class="cartBar" id="cartBar" onclick="abrirCarrinho()" style="display:none"><div><b id="cartInfo"></b><br><span id="cartSub"></span></div><button>VER CARRINHO →</button></div>
+<div class="bottomNav"><div class="active" onclick="window.scrollTo({top:0,behavior:'smooth'})"><span>🏠</span>Início</div><div onclick="document.getElementById('search').focus()"><span>🔍</span>Buscar</div><div onclick="abrirCarrinho()"><span>🛒</span>Carrinho</div><div onclick="showToast('❤️ Favoritos salvos!')"><span>❤️</span>Favoritos</div><div onclick="abrirZap()"><span>💬</span>WhatsApp</div></div>
+<div class="storyModal" id="storyModal"><div class="storyCard"><div style="font-size:50px">🔥</div><h2 id="storyTitle">Promo</h2><p id="storyText" style="color:#ddd6fe">Texto</p><button style="background:#fff;color:#000" onclick="document.getElementById('storyModal').classList.remove('open')">VER PRODUTOS →</button><button style="background:rgba(255,255,255,.15);color:#fff" onclick="document.getElementById('storyModal').classList.remove('open')">Fechar</button></div></div>
+<div class="drawer" id="drawer"><div class="drawerBox"><h2>🛒 Seu Carrinho <span style="float:right;cursor:pointer" onclick="fecharCarrinho()">✕</span></h2><div id="listaCarrinho"></div><div><label>Cupom</label><div class="cupomBox"><input id="cupomInput" placeholder="Ex: PEDRAO10"><button onclick="aplicarCupom()">APLICAR</button></div><p id="cupomMsg" style="font-size:12px;color:#4ade80"></p></div><div id="totalCarrinho" style="font-size:18px;font-weight:900;margin:12px 0"></div><label>Seu nome</label><input id="cliNome" placeholder="Ex: Pedro"><label>Endereço</label><input id="cliEnd" placeholder="Rua, número, bairro"><label>Pagamento</label><select id="cliPag"><option>Pix - 5% OFF</option><option>Dinheiro</option><option>Cartão na entrega</option></select><button style="width:100%;background:#25D366;color:#fff;padding:14px;border:none;border-radius:12px;font-weight:800" onclick="finalizar()">✅ ENVIAR NO WHATSAPP</button><button style="width:100%;background:#333;color:#fff;padding:12px;border:none;border-radius:12px;margin-top:8px" onclick="fecharCarrinho()">Continuar comprando</button></div></div>
 
-<div class="bottomNav">
-  <div class="active" onclick="window.scrollTo({top:0,behavior:'smooth'})"><span>🏠</span>Início</div>
-  <div onclick="document.getElementById('search').focus()"><span>🔍</span>Buscar</div>
-  <div onclick="abrirCarrinho()"><span>🛒</span>Carrinho</div>
-  <div onclick="showToast('❤️ Seus favoritos estão salvos!')"><span>❤️</span>Favoritos</div>
-  <div onclick="abrirZap()"><span>💬</span>WhatsApp</div>
-</div>
+<!-- PAINEL V2 CORRIGIDO -->
+<div class="adminPanel" id="adminPanel"><div class="adminBox" id="loginBox"><h2>🔐 Painel Admin V2</h2><input type="password" id="senha" placeholder="Senha"><button class="btnGreen" style="width:100%" onclick="login()">ENTRAR</button><button class="btnWhite" style="width:100%;margin-top:8px" onclick="fecharAdmin()">Fechar</button></div><div class="adminBox" id="painelBox" style="display:none"><h2>📊 Dashboard V2</h2><div class="dash"><div class="dashCard"><b id="dashPedidos">0</b><span>Pedidos hoje</span></div><div class="dashCard"><b id="dashFaturamento">R$ 0</b><span>Faturamento</span></div><div class="dashCard"><b id="dashProdutos">0</b><span>Produtos</span></div><div class="dashCard"><b>4.9 ⭐</b><span>Avaliação</span></div></div><div style="background:#0f0f16;border:1px solid #fde047;border-radius:14px;padding:14px;margin-bottom:16px"><b style="color:#fde047">🔑 Token GitHub</b><p style="font-size:12px;color:#aaa">Cole seu token aqui 1 vez. Fica só no seu navegador.</p><input id="ghToken" type="password" placeholder="ghp_..."><button class="btnGreen" onclick="salvarToken()">💾 SALVAR TOKEN</button><p id="tokenStatus" style="font-size:12px;color:#4ade80"></p></div><label>WhatsApp</label><input id="cfgZap"><label>Nome loja</label><input id="cfgNome"><button class="btnGreen" onclick="salvarConfig()">💾 SALVAR CONFIG</button><hr style="border:1px solid #333;margin:18px 0"><h3>➕ Produto</h3><input id="pNome" placeholder="Nome"><input id="pPreco" type="number" placeholder="Preço"><select id="pCat"><option value="narguile">Narguilé</option><option value="essencia">Essência</option><option value="carvao">Carvão</option><option value="rosh">Rosh</option><option value="vape">Vape</option></select><label>📸 Foto - Escolha do celular/PC</label><input id="pFotoFile" type="file" accept="image/*"><img id="pFotoPreview" style="width:100%;height:160px;object-fit:cover;border-radius:12px;display:none;margin-bottom:10px"><label>Ou link da foto</label><input id="pImg" placeholder="Link foto"><input type="hidden" id="pEditIndex" value="-1"><button class="btnGreen" style="width:100%" id="btnSalvarProd" onclick="salvarProdutoV2()">✅ SALVAR NO GITHUB PRA TODO MUNDO</button><p id="saveStatus" style="font-size:12px;color:#aaa;margin-top:8px"></p><hr style="border:1px solid #333;margin:18px 0"><h3>📦 Produtos</h3><div id="listaAdmin"></div><button class="btnWhite" style="width:100%;margin-top:14px" onclick="fecharAdmin()">Fechar</button></div></div>
 
-<div class="storyModal" id="storyModal"><div class="storyCard"><div style="font-size:50px" id="storyEmoji">🔥</div><h2 id="storyTitle" style="margin:12px 0 8px">Promo</h2><p id="storyText" style="color:#ddd6fe;line-height:1.6">Texto</p><button style="background:#fff;color:#000" onclick="document.getElementById('storyModal').classList.remove('open');document.getElementById('grid').scrollIntoView({behavior:'smooth'})">VER PRODUTOS →</button><button style="background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.3)" onclick="document.getElementById('storyModal').classList.remove('open')">Fechar</button></div></div>
-
-<div class="drawer" id="drawer"><div class="drawerBox"><h2>🛒 Seu Carrinho <span style="float:right;cursor:pointer" onclick="fecharCarrinho()">✕</span></h2><div id="listaCarrinho"></div><div style="margin:10px 0"><label style="font-size:12px;color:#aaa">Cupom</label><div class="cupomBox"><input id="cupomInput" placeholder="Ex: PEDRAO10"><button onclick="aplicarCupom()">APLICAR</button></div><p id="cupomMsg" style="font-size:12px;color:#4ade80;margin-top:6px"></p></div><div id="totalCarrinho" style="font-size:18px;font-weight:900;margin:12px 0"></div><div class="track" id="trackBox" style="display:none"><b>📦 Rastreio do seu pedido:</b><div class="ok">✅ Pedido recebido</div><div class="ok">🔥 Preparando seu pedido...</div><div class="wait">🛵 Saiu para entrega - chega em ~30 min</div><div class="wait">🏠 Entregue - aproveita o rolê!</div></div><label style="font-size:12px;color:#aaa">Seu nome</label><input id="cliNome" placeholder="Ex: Pedro"><label style="font-size:12px;color:#aaa">Endereço</label><input id="cliEnd" placeholder="Rua, número, bairro"><label style="font-size:12px;color:#aaa">Pagamento</label><select id="cliPag"><option>Pix - 5% OFF</option><option>Dinheiro</option><option>Cartão na entrega</option></select><button style="width:100%;background:#25D366;color:#fff;padding:14px;border:none;border-radius:12px;font-weight:800" onclick="finalizar()">✅ ENVIAR NO WHATSAPP</button><button style="width:100%;background:#333;color:#fff;padding:12px;border:none;border-radius:12px;margin-top:8px" onclick="fecharCarrinho()">Continuar comprando</button></div></div>
-
-<div class="adminPanel" id="adminPanel"><div class="adminBox" id="loginBox"><h2>🔐 Painel Admin</h2><input type="password" id="senha" placeholder="Senha"><button class="btnGreen" style="width:100%" onclick="login()">ENTRAR</button><button class="btnWhite" style="width:100%;margin-top:8px" onclick="fecharAdmin()">Fechar</button></div><div class="adminBox" id="painelBox" style="display:none">
-<h2>📊 Dashboard - Pedrão</h2>
-<div class="dash"><div class="dashCard"><b id="dashPedidos">0</b><span>Pedidos hoje</span></div><div class="dashCard"><b id="dashFaturamento">R$ 0</b><span>Faturamento</span></div><div class="dashCard"><b id="dashProdutos">0</b><span>Produtos ativos</span></div><div class="dashCard"><b>4.9 ⭐</b><span>Avaliação média</span></div></div>
-<p style="font-size:13px;color:#aaa;margin-bottom:12px">🏆 Mais vendido hoje: <b style="color:#fde047">Love 66</b></p>
-<label style="font-size:12px;color:#aaa">WhatsApp</label><input id="cfgZap"><label style="font-size:12px;color:#aaa">Nome loja</label><input id="cfgNome"><button class="btnGreen" onclick="salvarConfig()">💾 SALVAR CONFIG</button><hr style="border:1px solid #333;margin:18px 0"><h3>➕ Produto</h3><input id="pNome" placeholder="Nome"><input id="pPreco" type="number" placeholder="Preço"><select id="pCat"><option value="narguile">Narguilé</option><option value="essencia">Essência</option><option value="carvao">Carvão</option><option value="rosh">Rosh</option><option value="vape">Vape</option></select><input id="pImg" placeholder="Link foto"><input type="hidden" id="pEditIndex" value="-1"><button class="btnGreen" style="width:100%" onclick="salvarProduto()">✅ SALVAR</button><hr style="border:1px solid #333;margin:18px 0"><h3>📦 Produtos</h3><div id="listaAdmin"></div><button class="btnWhite" style="width:100%;margin-top:14px" onclick="fecharAdmin()">Fechar</button></div></div>
+<!-- BOTÃO ADMIN FIXO CORRIGIDO - AGORA CLICA -->
+<button onclick="abrirAdmin()" style="position:fixed;bottom:80px;left:10px;background:#fff;color:#000;border:none;padding:10px 14px;border-radius:99px;font-size:12px;font-weight:800;z-index:9999;box-shadow:0 8px 20px rgba(0,0,0,.5);cursor:pointer">⚙️ Admin</button>
 
 <script>
+const GH_OWNER='pedraohookah'; const GH_REPO='pedrao-hookah';
 let padrao=[
 {n:'Narguilé Completo Amazon',p:349.90,old:429.90,c:'narguile',img:'https://images.unsplash.com/photo-1527661591475-527312dd65f5?w=500',badge:'MAIS VENDIDO',estoque:3},
 {n:'Essência Adalya Love 66 - 50g',p:24.90,old:32.90,c:'essencia',img:'https://images.unsplash.com/photo-1569529465841-dfecdab7503b?w=500',badge:'🔥 PROMO',estoque:8},
 {n:'Carvão de Coco 1kg',p:34.90,old:0,c:'carvao',img:'https://images.unsplash.com/photo-1600788886242-5c96aabe3757?w=500',badge:'',estoque:12},
 {n:'Rosh Cerâmica',p:49.90,old:0,c:'rosh',img:'https://images.unsplash.com/photo-1571613316887-6f8d5cbf7ef7?w=500',badge:'',estoque:5},
 {n:'Pod Descartável 6000 Puffs',p:79.90,old:99.90,c:'vape',img:'https://images.unsplash.com/photo-1622543925917-763c34d1a86e?w=500',badge:'NOVO',estoque:2},
-];
 {n:'test 4444',p:90,old:0,c:'essencia',img:'https://pedraohookah.github.io/pedrao-hookah/testx1.jpg.png',badge:'',estoque:10},
-let produtos=JSON.parse(localStorage.getItem('pedrao_produtos')||JSON.stringify(padrao));
+];
+let produtos=[...padrao];
 let config=JSON.parse(localStorage.getItem('pedrao_config')||'{"zap":"5511989700325","nome":"Pedrão Hookah Shop"}');
 let catAtual='todos'; let carrinho={}; let desconto=0; let favs=new Set();
 let pontos=parseInt(localStorage.getItem('pedrao_pontos')||'0');
 let vendas=JSON.parse(localStorage.getItem('pedrao_vendas')||'{"pedidos":0,"faturamento":0}');
-function fmt(v){return 'R$ '+v.toFixed(2).replace('.',',')}
-function salvar(){ localStorage.setItem('pedrao_produtos',JSON.stringify(produtos)); localStorage.setItem('pedrao_config',JSON.stringify(config)); localStorage.setItem('pedrao_pontos',pontos); localStorage.setItem('pedrao_vendas',JSON.stringify(vendas)); }
-function atualizarDash(){ document.getElementById('dashPedidos').innerText=vendas.pedidos; document.getElementById('dashFaturamento').innerText=fmt(vendas.faturamento); document.getElementById('dashProdutos').innerText=produtos.length; }
+async function carregarProdutosGitHub(){ try{ let r=await fetch('produtos.json?v='+Date.now()); if(r.ok){ let j=await r.json(); if(Array.isArray(j)&&j.length){ produtos=j; render(produtos); atualizarDash(); } } }catch(e){} }
+function fmt(v){return 'R$ '+Number(v).toFixed(2).replace('.',',')}
+function salvar(){ localStorage.setItem('pedrao_config',JSON.stringify(config)); localStorage.setItem('pedrao_pontos',pontos); localStorage.setItem('pedrao_vendas',JSON.stringify(vendas)); }
+function atualizarDash(){ let d1=document.getElementById('dashPedidos'); if(d1){ d1.innerText=vendas.pedidos; document.getElementById('dashFaturamento').innerText=fmt(vendas.faturamento); document.getElementById('dashProdutos').innerText=produtos.length; } }
 function atualizarPontos(){ document.getElementById('pontosTxt').innerText=pontos+' pontos'; document.getElementById('pontosBar').style.width=Math.min(pontos,100)+'%'; }
 function abrirStory(titulo,texto){ document.getElementById('storyTitle').innerText=titulo; document.getElementById('storyText').innerText=texto; document.getElementById('storyModal').classList.add('open'); }
 function resgatarPontos(){ if(pontos>=100){ pontos-=100; desconto=0.10; salvar(); atualizarPontos(); showToast('🎉 Você resgatou R$ 10 OFF!'); abrirCarrinho(); } else showToast(`Faltam ${100-pontos} pontos p/ resgatar!`); }
 function compartilhar(){ let texto=`🔥 Pedrão Hookah Shop - Suzano! Entrega em 30 min, cupom PEDRAO10 com 10% OFF!`; window.open(`https://wa.me/?text=`+encodeURIComponent(texto),'_blank'); showToast('📤 Compartilhou! Use PEDRAO10'); }
 function montarKit(){ let checks=document.querySelectorAll('.kitCheck:checked'); if(!checks.length) return alert('Marca pelo menos 1 item!'); checks.forEach(c=>{ let idx=parseInt(c.dataset.idx); carrinho[idx]=(carrinho[idx]||0)+1; }); atualizar(); filtrar(); showToast('🎒 Kit adicionado!'); abrirCarrinho(); }
-function render(lista){
-  document.getElementById('grid').innerHTML=lista.map((pr)=>{
-    let idx=produtos.indexOf(pr); let q=carrinho[idx]||0; let off=pr.old?Math.round((1-pr.p/pr.old)*100):0; let pixVal=pr.p*0.95;
-    return `<div class="card">${pr.badge?`<div class="badge">${pr.badge}</div>`:''}${off?`<div class="off">-${off}%</div>`:''}<button class="fav" onclick="toggleFav(${idx},this)">${favs.has(idx)?'❤️':'🤍'}</button><img src="${pr.img}"><div class="b"><h3>${pr.n}</h3><div class="stars">★★★★★ <span>4.9 (120)</span></div>${pr.old?`<div class="old">${fmt(pr.old)}</div>`:''}<div class="preco">${fmt(pr.p)}</div><div class="pix">💚 ${fmt(pixVal)} no PIX</div>${pr.estoque<=5?`<div class="estoque">🔥 Só restam ${pr.estoque} unidades!</div>`:''}<button onclick="add(${idx})">${q?`NO CARRINHO • ${q} +`:'ADICIONAR +'}</button></div></div>`
-  }).join('');
-}
-function toggleFav(idx,btn){ if(favs.has(idx)){favs.delete(idx);btn.innerText='🤍'} else {favs.add(idx);btn.innerText='❤️'; showToast('❤️ Salvo nos favoritos!')} }
-function showToast(msg){ let t=document.getElementById('toast'); t.innerText=msg; t.style.display='block'; setTimeout(()=>t.style.display='none',1600); }
+function render(lista){ document.getElementById('grid').innerHTML=lista.map((pr)=>{ let idx=produtos.indexOf(pr); let q=carrinho[idx]||0; let off=pr.old?Math.round((1-pr.p/pr.old)*100):0; let pixVal=pr.p*0.95; return `<div class="card">${pr.badge?`<div class="badge">${pr.badge}</div>`:''}${off?`<div class="off">-${off}%</div>`:''}<button class="fav" onclick="toggleFav(${idx},this)">${favs.has(idx)?'❤️':'🤍'}</button><img src="${pr.img}" onerror="this.src='https://images.unsplash.com/photo-1527661591475-527312dd65f5?w=500'"><div class="b"><h3>${pr.n}</h3><div class="stars">★★★★★ <span>4.9 (120)</span></div>${pr.old?`<div class="old">${fmt(pr.old)}</div>`:''}<div class="preco">${fmt(pr.p)}</div><div class="pix">💚 ${fmt(pixVal)} no PIX</div>${pr.estoque<=5?`<div class="estoque">🔥 Só restam ${pr.estoque} unidades!</div>`:''}<button onclick="add(${idx})">${q?`NO CARRINHO • ${q} +`:'ADICIONAR +'}</button></div></div>` }).join(''); }
+function toggleFav(idx,btn){ if(favs.has(idx)){favs.delete(idx);btn.innerText='🤍'} else {favs.add(idx);btn.innerText='❤️'; showToast('❤️ Salvo!')} }
+function showToast(msg){ let t=document.getElementById('toast'); t.innerText=msg; t.style.display='block'; setTimeout(()=>t.style.display='none',2200); }
 function usarCupom(){ navigator.clipboard.writeText('PEDRAO10'); showToast('🎁 Cupom PEDRAO10 copiado!'); }
 function aplicarCupom(){ let v=document.getElementById('cupomInput').value.toUpperCase().trim(); if(v=='PEDRAO10'){ desconto=0.10; document.getElementById('cupomMsg').innerText='✅ Cupom aplicado! 10% OFF'; abrirCarrinho(); } else { desconto=0; document.getElementById('cupomMsg').innerText='❌ Cupom inválido'; } }
 function filtrar(){ const t=document.getElementById('search').value.toLowerCase(); render(produtos.filter(p=>(catAtual=='todos'||p.c==catAtual)&&p.n.toLowerCase().includes(t))); }
 function filtrarCat(c,el){ catAtual=c; document.querySelectorAll('.catCard').forEach(b=>b.classList.remove('active')); el.classList.add('active'); filtrar(); }
-function add(idx){ carrinho[idx]=(carrinho[idx]||0)+1; atualizar(); filtrar(); showToast('✅ Adicionado no carrinho!'); }
+function add(idx){ carrinho[idx]=(carrinho[idx]||0)+1; atualizar(); filtrar(); showToast('✅ Adicionado!'); }
 function calcTotal(){ let t=0; for(let k in carrinho) t+=produtos[k].p*carrinho[k]; if(desconto) t=t*(1-desconto); return t; }
-function atualizar(){
-  let q=0; for(let k in carrinho) q+=carrinho[k]; let total=calcTotal();
-  let bar=document.getElementById('cartBar');
-  if(q>0){ bar.style.display='flex'; document.getElementById('cartInfo').innerText=`🛒 ${q} item(s)`; document.getElementById('cartSub').innerText=`Total: ${fmt(total)}${desconto?' • 10% OFF':''}`; } else bar.style.display='none';
-  let pct=Math.min(total/99*100,100); document.getElementById('freteBar').style.width=pct+'%';
-  document.getElementById('freteTxt').innerText= total>=99 ? '🎉 Você ganhou FRETE GRÁTIS!' : `🛵 Falta ${fmt(99-total)} p/ frete grátis`;
-}
+function atualizar(){ let q=0; for(let k in carrinho) q+=carrinho[k]; let total=calcTotal(); let bar=document.getElementById('cartBar'); if(q>0){ bar.style.display='flex'; document.getElementById('cartInfo').innerText=`🛒 ${q} item(s)`; document.getElementById('cartSub').innerText=`Total: ${fmt(total)}${desconto?' • 10% OFF':''}`; } else bar.style.display='none'; let pct=Math.min(total/99*100,100); document.getElementById('freteBar').style.width=pct+'%'; document.getElementById('freteTxt').innerText= total>=99 ? '🎉 Você ganhou FRETE GRÁTIS!' : `🛵 Falta ${fmt(99-total)} p/ frete grátis`; }
 function abrirCarrinho(){ let html=''; let sub=0; for(let k in carrinho){ sub+=produtos[k].p*carrinho[k]; html+=`<div class="itemCart"><img src="${produtos[k].img}"><div style="flex:1"><b>${produtos[k].n}</b><br><small>${fmt(produtos[k].p)}</small></div><div><button class="qBtn" onclick="mudarQtd(${k},-1)">-</button> <b>${carrinho[k]}</b> <button class="qBtn" onclick="mudarQtd(${k},1)">+</button></div></div>`; } if(!html) html='<p style="color:#888">Carrinho vazio</p>'; document.getElementById('listaCarrinho').innerHTML=html; let total=calcTotal(); document.getElementById('totalCarrinho').innerHTML=`Subtotal: ${fmt(sub)}${desconto?`<br><span style="color:#4ade80;font-size:14px">Desconto: -${fmt(sub-total)}</span>`:''}<br>Total: ${fmt(total)}`; document.getElementById('drawer').classList.add('open'); }
 function fecharCarrinho(){ document.getElementById('drawer').classList.remove('open'); }
 function mudarQtd(k,d){ carrinho[k]+=d; if(carrinho[k]<=0) delete carrinho[k]; atualizar(); filtrar(); abrirCarrinho(); }
 function abrirZap(){ window.open(`https://wa.me/${config.zap}?text=Olá! Vim pelo site do ${config.nome}`,'_blank'); }
-function finalizar(){
-  let nome=document.getElementById('cliNome').value; let end=document.getElementById('cliEnd').value; let pag=document.getElementById('cliPag').value; if(!nome||!end) return alert('Preenche nome e endereço!');
-  let msg=`*NOVO PEDIDO - ${config.nome}*%0A%0A`; let sub=0; for(let k in carrinho){ sub+=produtos[k].p*carrinho[k]; msg+=`• ${carrinho[k]}x ${produtos[k].n} - ${fmt(produtos[k].p*carrinho[k])}%0A`; } let total=calcTotal(); if(desconto) msg+=`Cupom: -10%%0A`; msg+=`%0A*Total: ${fmt(total)}*%0A*Nome:* ${nome}%0A*Endereço:* ${end}%0A*Pagamento:* ${pag}`;
-  pontos+=Math.floor(total); vendas.pedidos++; vendas.faturamento+=total; salvar(); atualizarPontos(); atualizarDash();
-  document.getElementById('trackBox').style.display='block'; showToast(`🎁 Você ganhou ${Math.floor(total)} pontos!`);
-  setTimeout(()=>{ window.open(`https://wa.me/${config.zap}?text=`+msg,'_blank'); },800);
-}
-function abrirAdmin(){ document.getElementById('adminPanel').classList.add('open'); document.getElementById('loginBox').style.display='block'; document.getElementById('painelBox').style.display='none'; }
+function finalizar(){ let nome=document.getElementById('cliNome').value; let end=document.getElementById('cliEnd').value; let pag=document.getElementById('cliPag').value; if(!nome||!end) return alert('Preenche nome e endereço!'); let msg=`*NOVO PEDIDO - ${config.nome}*%0A%0A`; let sub=0; for(let k in carrinho){ sub+=produtos[k].p*carrinho[k]; msg+=`• ${carrinho[k]}x ${produtos[k].n} - ${fmt(produtos[k].p*carrinho[k])}%0A`; } let total=calcTotal(); if(desconto) msg+=`Cupom: -10%%0A`; msg+=`%0A*Total: ${fmt(total)}*%0A*Nome:* ${nome}%0A*Endereço:* ${end}%0A*Pagamento:* ${pag}`; pontos+=Math.floor(total); vendas.pedidos++; vendas.faturamento+=total; salvar(); atualizarPontos(); atualizarDash(); showToast(`🎁 Você ganhou ${Math.floor(total)} pontos!`); setTimeout(()=>{ window.open(`https://wa.me/${config.zap}?text=`+msg,'_blank'); },800); }
+function abrirAdmin(){ let ag=document.getElementById('ageGate'); if(ag) ag.style.display='none'; document.getElementById('adminPanel').classList.add('open'); document.getElementById('loginBox').style.display='block'; document.getElementById('painelBox').style.display='none'; }
 function fecharAdmin(){ document.getElementById('adminPanel').classList.remove('open'); }
-function login(){ if(document.getElementById('senha').value=='pedro7755'){ document.getElementById('loginBox').style.display='none'; document.getElementById('painelBox').style.display='block'; document.getElementById('cfgZap').value=config.zap; document.getElementById('cfgNome').value=config.nome; renderAdmin(); atualizarDash(); } else alert('Senha errada!'); }
+function login(){ if(document.getElementById('senha').value=='pedro7755'){ document.getElementById('loginBox').style.display='none'; document.getElementById('painelBox').style.display='block'; document.getElementById('cfgZap').value=config.zap; document.getElementById('cfgNome').value=config.nome; let tk=localStorage.getItem('pedrao_gh_token')||''; document.getElementById('ghToken').value=tk; document.getElementById('tokenStatus').innerText=tk?'✅ Token salvo!':'⚠️ Cole seu Token do GitHub pra salvar pra todo mundo.'; renderAdmin(); atualizarDash(); } else alert('Senha errada!'); }
+function salvarToken(){ let t=document.getElementById('ghToken').value.trim(); if(!t) return alert('Cole o Token!'); localStorage.setItem('pedrao_gh_token',t); document.getElementById('tokenStatus').innerText='✅ Token salvo!'; alert('Token salvo! ✅'); }
 function salvarConfig(){ config.zap=document.getElementById('cfgZap').value; config.nome=document.getElementById('cfgNome').value; salvar(); filtrar(); alert('Salvo! ✅'); }
-function salvarProduto(){ let nome=document.getElementById('pNome').value; let preco=parseFloat(document.getElementById('pPreco').value); let cat=document.getElementById('pCat').value; let img=document.getElementById('pImg').value||'https://images.unsplash.com/photo-1527661591475-527312dd65f5?w=500'; let idx=document.getElementById('pEditIndex').value; if(!nome||!preco) return alert('Preenche nome e preço!'); if(idx=='-1') produtos.push({n:nome,p:preco,old:0,c:cat,img,badge:'',estoque:10}); else produtos[idx]={...produtos[idx],n:nome,p:preco,c:cat,img}; document.getElementById('pNome').value=''; document.getElementById('pPreco').value=''; document.getElementById('pImg').value=''; document.getElementById('pEditIndex').value='-1'; salvar(); filtrar(); renderAdmin(); atualizarDash(); alert('Produto salvo! ✅'); }
-function renderAdmin(){ document.getElementById('listaAdmin').innerHTML=produtos.map((p,i)=>`<div class="prodAdmin"><img src="${p.img}"><div style="flex:1"><b>${p.n}</b><br><small>${fmt(p.p)}</small></div><button class="btnWhite" onclick="editar(${i})">✏️</button><button class="btnRed" onclick="excluir(${i})">🗑️</button></div>`).join(''); }
+function fileToBase64(file){ return new Promise((res,rej)=>{ let r=new FileReader(); r.onload=()=>res(r.result.split(',')[1]); r.onerror=rej; r.readAsDataURL(file); }); }
+function limparNomeArquivo(nome){ return nome.toLowerCase().replace(/[^a-z0-9.]/g,'-').replace(/-+/g,'-'); }
+document.getElementById('pFotoFile').addEventListener('change',function(){ let f=this.files[0]; if(!f) return; let url=URL.createObjectURL(f); let prev=document.getElementById('pFotoPreview'); prev.src=url; prev.style.display='block'; });
+async function githubGetSha(path,token){ let r=await fetch(`https://api.github.com/repos/${GH_OWNER}/${GH_REPO}/contents/${path}`,{headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github+json'}}); if(r.status==404) return null; if(!r.ok) throw new Error('Erro GitHub: '+r.status); let j=await r.json(); return j.sha; }
+async function githubUpload(path,base64,token,msg){ let sha=await githubGetSha(path,token); let body={message:msg,content:base64}; if(sha) body.sha=sha; let r=await fetch(`https://api.github.com/repos/${GH_OWNER}/${GH_REPO}/contents/${path}`,{method:'PUT',headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github+json','Content-Type':'application/json'},body:JSON.stringify(body)}); if(!r.ok){ let t=await r.text(); throw new Error('GitHub: '+t.slice(0,200)); } return await r.json(); }
+function b64(str){ return btoa(unescape(encodeURIComponent(str))); }
+async function salvarProdutoV2(){ let token=(localStorage.getItem('pedrao_gh_token')||'').trim(); if(!token) return alert('⚠️ Cole seu Token do GitHub primeiro!'); let nome=document.getElementById('pNome').value.trim(); let preco=parseFloat(document.getElementById('pPreco').value); let cat=document.getElementById('pCat').value; let imgLink=document.getElementById('pImg').value.trim(); let idx=document.getElementById('pEditIndex').value; if(!nome||!preco) return alert('Preenche nome e preço!'); document.getElementById('saveStatus').innerText='⏳ Salvando...'; document.getElementById('btnSalvarProd').disabled=true; try{ let file=document.getElementById('pFotoFile').files[0]; if(file){ let nomeArq=limparNomeArquivo(Date.now()+'-'+file.name); let b64img=await fileToBase64(file); await githubUpload(nomeArq,b64img,token,'Upload foto '+nomeArq); imgLink=`https://${GH_OWNER}.github.io/${GH_REPO}/${nomeArq}`; } if(!imgLink) imgLink='https://images.unsplash.com/photo-1527661591475-527312dd65f5?w=500'; let novo={n:nome,p:preco,old:0,c:cat,img:imgLink,badge:'',estoque:10}; if(idx=='-1') produtos.push(novo); else produtos[idx]={...produtos[idx],...novo}; await githubUpload('produtos.json',b64(JSON.stringify(produtos,null,2)),token,'Atualizar produtos via Painel V2'); document.getElementById('pNome').value=''; document.getElementById('pPreco').value=''; document.getElementById('pImg').value=''; document.getElementById('pFotoFile').value=''; document.getElementById('pFotoPreview').style.display='none'; document.getElementById('pEditIndex').value='-1'; document.getElementById('saveStatus').innerText='✅ Salvo no GitHub! Em 1 min aparece pra todo mundo!'; filtrar(); renderAdmin(); atualizarDash(); showToast('✅ Salvo pra todo mundo!'); }catch(e){ document.getElementById('saveStatus').innerText='❌ Erro: '+e.message; alert('Erro: '+e.message); } document.getElementById('btnSalvarProd').disabled=false; }
+async function excluirV2(i){ if(!confirm('Excluir '+produtos[i].n+'?')) return; let token=(localStorage.getItem('pedrao_gh_token')||'').trim(); if(!token) return alert('Cole o Token primeiro!'); produtos.splice(i,1); try{ await githubUpload('produtos.json',b64(JSON.stringify(produtos,null,2)),token,'Excluir produto'); filtrar(); renderAdmin(); atualizarDash(); alert('Excluído! ✅'); }catch(e){ alert('Erro: '+e.message); } }
+function renderAdmin(){ document.getElementById('listaAdmin').innerHTML=produtos.map((p,i)=>`<div class="prodAdmin"><img src="${p.img}"><div style="flex:1"><b>${p.n}</b><br><small>${fmt(p.p)}</small></div><button class="btnWhite" onclick="editar(${i})">✏️</button><button class="btnRed" onclick="excluirV2(${i})">🗑️</button></div>`).join(''); }
 function editar(i){ let p=produtos[i]; document.getElementById('pNome').value=p.n; document.getElementById('pPreco').value=p.p; document.getElementById('pCat').value=p.c; document.getElementById('pImg').value=p.img; document.getElementById('pEditIndex').value=i; }
-function excluir(i){ if(confirm('Excluir '+produtos[i].n+'?')){ produtos.splice(i,1); salvar(); filtrar(); renderAdmin(); atualizarDash(); } }
 let seg=10799; setInterval(()=>{ seg--; let h=Math.floor(seg/3600),m=Math.floor(seg%3600/60),s=seg%60; document.getElementById('timer').innerText=`${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`; },1000);
 let provas=[['Lucas de Suzano','acabou de comprar Love 66'],['Maria de Suzano','acabou de comprar Carvão 1kg'],['Rafael de Suzano','acabou de comprar Pod 6000 Puffs'],['Júlia de Suzano','acabou de usar o cupom PEDRAO10']];
 let pi=0; setInterval(()=>{ let p=provas[pi%provas.length]; document.getElementById('spNome').innerText=p[0]; document.getElementById('spTexto').innerText=p[1]+' • agora mesmo'; let el=document.getElementById('socialProof'); el.style.display='flex'; setTimeout(()=>el.style.display='none',4000); pi++; },15000);
 if(window.location.search.includes('admin')){ abrirAdmin(); }
-render(produtos); atualizar(); atualizarPontos(); atualizarDash();
+render(produtos); atualizar(); atualizarPontos(); atualizarDash(); carregarProdutosGitHub();
 </script>
-<button onclick="abrirAdmin()" style="position:fixed;bottom:10px;left:10px;background:#333;color:#888;border:none;padding:8px 12px;border-radius:99px;font-size:11px;z-index:999">⚙️ Admin</button>
 </body>
 </html>
