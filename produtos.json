@@ -1,0 +1,65 @@
+[
+  {
+    "n": "Narguilé Completo Amazon",
+    "p": 349.9,
+    "old": 429.9,
+    "c": "narguile",
+    "img": "https://images.unsplash.com/photo-1527661591475-527312dd65f5?w=500",
+    "badge": "MAIS VENDIDO",
+    "estoque": 3
+  },
+  {
+    "n": "Essência Adalya Love 66 - 50g",
+    "p": 24.9,
+    "old": 32.9,
+    "c": "essencia",
+    "img": "https://images.unsplash.com/photo-1569529465841-dfecdab7503b?w=500",
+    "badge": "🔥 PROMO",
+    "estoque": 8
+  },
+  {
+    "n": "Carvão de Coco 1kg",
+    "p": 34.9,
+    "old": 0,
+    "c": "carvao",
+    "img": "https://images.unsplash.com/photo-1600788886242-5c96aabe3757?w=500",
+    "badge": "",
+    "estoque": 12
+  },
+  {
+    "n": "Rosh Cerâmica",
+    "p": 49.9,
+    "old": 0,
+    "c": "rosh",
+    "img": "https://images.unsplash.com/photo-1571613316887-6f8d5cbf7ef7?w=500",
+    "badge": "",
+    "estoque": 5
+  },
+  {
+    "n": "Pod Descartável 6000 Puffs",
+    "p": 79.9,
+    "old": 99.9,
+    "c": "vape",
+    "img": "https://images.unsplash.com/photo-1622543925917-763c34d1a86e?w=500",
+    "badge": "NOVO",
+    "estoque": 2
+  },
+  {
+    "n": "test 4444",
+    "p": 90,
+    "old": 0,
+    "c": "essencia",
+    "img": "https://pedraohookah.github.io/pedrao-hookah/testx1.jpg.png",
+    "badge": "",
+    "estoque": 10
+  },
+  {
+    "n": "test444",
+    "p": 99.99,
+    "old": 0,
+    "c": "narguile",
+    "img": "https://pedraohookah.github.io/pedrao-hookah/1797532360955-testx1.jpg.png.jpg",
+    "badge": "",
+    "estoque": 10
+  }
+]
