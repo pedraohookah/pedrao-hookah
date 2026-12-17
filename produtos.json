@@ -61,5 +61,14 @@
     "img": "https://pedraohookah.github.io/pedrao-hookah/1797532360955-testx1.jpg.png.jpg",
     "badge": "",
     "estoque": 10
+  },
+  {
+    "n": "Carvão Fumax 1kg",
+    "p": 50,
+    "old": 0,
+    "c": "carvao",
+    "img": "https://pedraohookah.github.io/pedrao-hookah/1797532667762-mercado-libre.jpg",
+    "badge": "",
+    "estoque": 10
   }
 ]
